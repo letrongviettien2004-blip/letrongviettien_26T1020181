@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LaptopTech — Công nghệ trong tầm tay</title>
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Alata&family=Radio+Canada+Big:wght@400;500;600;700&family=Source+Code+Pro:wght@500;600&display=swap" rel="stylesheet">
+  <!-- Material Symbols -->
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=block" rel="stylesheet">
+  <!-- Liên kết file CSS -->
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+  <div class="app-wrapper">
+    <!-- Header -->
+    <header class="site-header">
+      <div class="container header-top">
+        <!-- Logo LaptopTech (khuyên đổi tên file thành logo-laptoptech.png) -->
+        <a href="../pages/trangchu.code.html" class="brand-logo">
+          <div class="logo-box">
+            <img src="../assets/images/Logo LaptopTech xanh hiện đại.png" alt="Logo LaptopTech" class="logo-img">
+          </div>
+        </a>
+
+        <!-- Thanh tìm kiếm -->
+        <div class="search-box">
+          <span class="material-symbols-outlined search-icon">search</span>
+          <input type="text" placeholder="Tìm kiếm laptop, thương hiệu, cấu hình...">
+        </div>
+
+        <!-- Nút Đăng nhập & Giỏ hàng -->
+        <div class="header-actions">
+          <button class="btn btn-outline-light" type="button"><a href="../pages/dangnhap.code.html">
+            <span class="material-symbols-outlined icon-user">person</span>
+            <span>Đăng nhập / Đăng ký</span>
+              </a>
+          </button>
+          <button class="cart-btn" type="button" aria-label="Giỏ hàng"><a href="../pages/giohang.code.html">
+            <span class="material-symbols-outlined">shopping_cart</span>
+            <span class="cart-badge">2</span>
+            </a>
+          </button>
+        </div>
+      </div>
+
+      <!-- Thanh menu điều hướng xanh đậm -->
+      <nav class="nav-bar">
+        <div class="container nav-inner">
+          <a href="../pages/trangchu.code.html" class="nav-link active">Trang chủ</a>
+          <a href="../pages/sanpham.code.html" class="nav-link">Laptop</a>
+          <a href="#" class="nav-link">Laptop Gaming</a>
+          <a href="#" class="nav-link">Laptop Văn phòng</a>
+          <a href="#" class="nav-link">Phụ kiện</a>
+          <a href="../pages/gioithieu.code.html" class="nav-link">Liên hệ</a>
+        </div>
+      </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main-content">
+      <!-- Hero Banner -->
+      <section class="hero-section">
+        <div class="container hero-grid">
+          <div class="hero-text">
+            <span class="badge badge-sky">
+              <span class="material-symbols-outlined badge-icon">verified</span>
+              Chính hãng 100% · Trả góp 0%
+            </span>
+            <h1 class="hero-title">Công nghệ trong tầm tay</h1>
+            <p class="hero-desc">
+              Khám phá laptop chính hãng với giá tốt nhất. Đầy đủ các dòng máy từ học tập, văn phòng mỏng nhẹ đến gaming và đồ họa chuyên nghiệp.
+            </p>
+            <div class="hero-buttons">
+              <a href="#featured" class="btn btn-sky">
+                <span>Mua ngay</span>
+                <span class="material-symbols-outlined">arrow_forward</span>
+              </a>
+              <a href="#" class="btn btn-white">Tư vấn chọn máy</a>
+            </div>
+          </div>
+
+          <div class="hero-visual">
+            <div class="hero-photo-box">
+              <img src="../assets/images/bannerdau.jpg" alt="Laptop công nghệ trong tầm tay">
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Danh mục sản phẩm -->
+      <section class="section">
+        <div class="container">
+          <div class="section-header">
+            <h2 class="section-title">Danh mục sản phẩm</h2>
+            <a href="#" class="link-more">Xem tất cả</a>
+          </div>
+
+          <div class="category-grid">
+            <a href="#" class="category-card">
+              <div class="cat-icon-box">
+                <span class="material-symbols-outlined">sports_esports</span>
+              </div>
+              <div class="cat-text">
+                <h3>Laptop Gaming</h3>
+                <p>RTX 4050 / 4060 · 144Hz</p>
+              </div>
+            </a>
+
+            <a href="#" class="category-card">
+              <div class="cat-icon-box">
+                <span class="material-symbols-outlined">work</span>
+              </div>
+              <div class="cat-text">
+                <h3>Laptop Văn phòng</h3>
+                <p>Mỏng nhẹ · Pin 12 giờ</p>
+              </div>
+            </a>
+
+            <a href="#" class="category-card">
+              <div class="cat-icon-box">
+                <span class="material-symbols-outlined">school</span>
+              </div>
+              <div class="cat-text">
+                <h3>Laptop Sinh viên</h3>
+                <p>Giá tốt · Bền bỉ mỗi ngày</p>
+              </div>
+            </a>
+
+            <a href="#" class="category-card">
+              <div class="cat-icon-box">
+                <span class="material-symbols-outlined">palette</span>
+              </div>
+              <div class="cat-text">
+                <h3>Laptop Đồ họa</h3>
+                <p>Màn 100% sRGB · Chip hiệu năng</p>
+              </div>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Sản phẩm nổi bật -->
+      <section id="featured" class="section">
+        <div class="container">
+          <div class="section-header">
+            <h2 class="section-title">Sản phẩm nổi bật</h2>
+            <a href="#" class="link-more">Xem thêm laptop</a>
+          </div>
+
+          <div class="product-grid">
+            <article class="product-card">
+              <div class="product-thumb">
+                <img src="../assets/images/MacBook Air M3.jpg" alt="Macbook Air M3">
+              </div>
+              <div class="product-info">
+                <h3 class="product-name">Macbook Air M3</h3>
+                <p class="product-specs">Apple M3 · 16GB · 256GB SSD</p>
+                <div class="product-price">
+                  <span class="price-current">26.990.000₫</span>
+                  <span class="price-old">28.990.000₫</span>
+                </div>
+                     <button class="btn btn-sky btn-buy" type="button"><a href="chitiet.code.html">Mua ngay</a></button>
+              </div>
+            </article>
+
+            <article class="product-card">
+              <div class="product-thumb">
+                <img src="../assets/images/ASUS Vivobook 15.jpg" alt="ASUS Vivobook 15">
+              </div>
+              <div class="product-info">
+                <h3 class="product-name">ASUS Vivobook 15</h3>
+                <p class="product-specs">Core i5-13500H · 16GB · 512GB</p>
+                <div class="product-price">
+                  <span class="price-current">15.490.000₫</span>
+                  <span class="price-old">17.290.000₫</span>
+                </div>
+                     <button class="btn btn-sky btn-buy" type="button"><a href="chitiet.code.html">Mua ngay</a></button>
+              </div>
+            </article>
+
+            <article class="product-card">
+              <div class="product-thumb">
+                <img src="../assets/images/Lenovo IdeaPad Slim 5.jpg" alt="Lenovo IdeaPad Slim 5">
+              </div>
+              <div class="product-info">
+                <h3 class="product-name">Lenovo IdeaPad Slim 5</h3>
+                <p class="product-specs">Ryzen 7 7730U · 16GB · 512GB</p>
+                <div class="product-price">
+                  <span class="price-current">16.290.000₫</span>
+                  <span class="price-old">18.490.000₫</span>
+                </div>
+                     <button class="btn btn-sky btn-buy" type="button"><a href="chitiet.code.html">Mua ngay</a></button>
+              </div>
+            </article>
+
+            <article class="product-card">
+              <div class="product-thumb">
+                <img src="../assets/images/Dell Inspiron 15.jpg" alt="Dell Inspiron 15">
+              </div>
+              <div class="product-info">
+                <h3 class="product-name">Dell Inspiron 15</h3>
+                <p class="product-specs">Core i5-1335U · 16GB · 512GB</p>
+                <div class="product-price">
+                  <span class="price-current">15.990.000₫</span>
+                  <span class="price-old">18.000.000₫</span>
+                </div>
+                <button class="btn btn-sky btn-buy" type="button"><a href="chitiet.code.html">Mua ngay</a></button>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Sản phẩm bán chạy -->
+      <section class="section section-subtle">
+        <div class="container">
+          <div class="section-header">
+            <div class="title-with-badge">
+              <h2 class="section-title">Sản phẩm bán chạy</h2>
+              <span class="sub-badge">Bán chạy nhất</span>
+            </div>
+            <a href="#" class="link-more">Xem bảng xếp hạng</a>
+          </div>
+
+          <div class="product-grid">
+            <article class="product-card">
+              <div class="product-thumb">
+                <img src="../assets/images/ASUS TUF Gaming.jpg" alt="ASUS TUF Gaming">
+              </div>
+              <div class="product-info">
+                <h3 class="product-name">ASUS TUF Gaming</h3>
+                <p class="product-specs">i7-12700H · RTX 4050 · 16GB</p>
+                <div class="product-price">
+                  <span class="price-current">21.490.000₫</span>
+                  <span class="price-old">24.500.000₫</span>
+                </div>
+                    <button class="btn btn-sky btn-buy" type="button"><a href="chitiet.code.html">Mua ngay</a></button>
+              </div>
+            </article>
+
+            <article class="product-card">
+              <div class="product-thumb">
+                <img src="../assets/images/Acer Nitro V.jpg" alt="Acer Nitro V">
+              </div>
+              <div class="product-info">
+                <h3 class="product-name">Acer Nitro V</h3>
+                <p class="product-specs">i5-13420H · RTX 4050 · 16GB</p>
+                <div class="product-price">
+                  <span class="price-current">19.990.000₫</span>
+                  <span class="price-old">22.500.000₫</span>
+                </div>
+                     <button class="btn btn-sky btn-buy" type="button"><a href="chitiet.code.html">Mua ngay</a></button>
+              </div>
+            </article>
+
+            <article class="product-card">
+              <div class="product-thumb">
+                <img src="../assets/images/HP Pavilion 15.jpg" alt="HP Pavilion 15">
+              </div>
+              <div class="product-info">
+                <h3 class="product-name">HP Pavilion 15</h3>
+                <p class="product-specs">Core i5-1335U · 16GB · 512GB</p>
+                <div class="product-price">
+                  <span class="price-current">15.790.000₫</span>
+                  <span class="price-old">17.490.000₫</span>
+                </div>
+                     <button class="btn btn-sky btn-buy" type="button"><a href="chitiet.code.html">Mua ngay</a></button>
+              </div>
+            </article>
+
+            <article class="product-card">
+              <div class="product-thumb">
+                <img src="../assets/images/Lenovo LOQ.jpg" alt="Lenovo LOQ">
+              </div>
+              <div class="product-info">
+                <h3 class="product-name">Lenovo LOQ</h3>
+                <p class="product-specs">i5-12450H · RTX 4050 · 16GB</p>
+                <div class="product-price">
+                  <span class="price-current">24.490.000₫</span>
+                  <span class="price-old">27.490.000₫</span>
+                </div>
+                     <button class="btn btn-sky btn-buy" type="button"><a href="chitiet.code.html">Mua ngay</a></button>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Ưu đãi và khuyến mãi -->
+      <section class="section">
+        <div class="container">
+          <h2 class="section-title promo-section-title">Ưu đãi và khuyến mãi</h2>
+          <div class="promo-grid">
+            <div class="promo-card">
+              <div class="promo-icon-box">
+                <span class="material-symbols-outlined">local_offer</span>
+              </div>
+              <div class="promo-text">
+                <h4>Giảm giá sản phẩm</h4>
+                <p>Ưu đãi trực tiếp đến 3.000.000đ cho học sinh, sinh viên và khách hàng đặt online.</p>
+              </div>
+            </div>
+
+            <div class="promo-card">
+              <div class="promo-icon-box">
+                <span class="material-symbols-outlined">local_shipping</span>
+              </div>
+              <div class="promo-text">
+                <h4>Miễn phí vận chuyển</h4>
+                <p>Giao hàng nhanh trong ngày tại nội thành và miễn phí toàn quốc cho mọi đơn laptop.</p>
+              </div>
+            </div>
+
+            <div class="promo-card">
+              <div class="promo-icon-box">
+                <span class="material-symbols-outlined">featured_seasonal_and_gifts</span>
+              </div>
+              <div class="promo-text">
+                <h4>Quà tặng khi mua laptop</h4>
+                <p>Tặng kèm balo chống sốc cao cấp, chuột không dây và gói vệ sinh máy trọn đời.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+   <footer class="site-footer">
+      <div class="container footer-grid">
+        <div class="footer-col-brand">
+          <div class="brand-logo footer-logo">
+            <div class="footer-logo-card">
+              <img src="../assets/images/Logo LaptopTech xanh hiện đại.png" alt="Logo LaptopTech" class="logo-img">
+            </div>
+          </div>
+          <p class="footer-desc">
+            Hệ thống bán lẻ laptop chính hãng hàng đầu, cam kết sản phẩm nguyên seal, bảo hành chính hãng hậu mãi tận tâm.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Thông tin liên hệ</h4>
+          <ul>
+            <li>128 Nguyễn Thị Minh Khai, Quận 3, TP. HCM</li>
+            <li>Hotline: 1900 8888</li>
+            <li>Email: hotro@laptoptech.vn</li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Chính sách cửa hàng</h4>
+          <ul>
+            <li><a href="#">Chính sách bảo hành</a></li>
+            <li><a href="#">Chính sách đổi trả</a></li>
+            <li><a href="#">Chính sách vận chuyển</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Kết nối với LaptopTech</h4>
+          <div class="social-buttons">
+            <a href="#" class="social-btn fb-btn">
+              <span class="material-symbols-outlined">thumb_up</span>
+              <span>Facebook</span>
+            </a>
+            <a href="#" class="social-btn zl-btn">
+              <span class="material-symbols-outlined">chat</span>
+              <span>Zalo</span>
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div class="container footer-bottom-inner">
+          <p>&copy; 2026 LaptopTech. Bản quyền thuộc về Công ty TNHH LaptopTech Việt Nam.</p>
+          <p class="footer-tagline">Công nghệ trong tầm tay</p>
+        </div>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>
